@@ -6,7 +6,7 @@ Official token list and blockchain assets repository for **TenterUSD (TNUSD)** a
 
 | Network | Chain ID | Contract Address |
 | :--- | :---: | :--- |
-| **BNB Smart Chain** | 56 | `0x9A87097Eb03393bcD00e4dEF311f1E81970A7aaB` |
+| **BNB Smart Chain** | 56 | `0x5cf4D0F64B2a4FF79775a5a4c63308fe20B76022` |
 | **Ethereum** | 1 | `0x5cf4D0F64B2a4FF79775a5a4c63308fe20B76022` |
 | **Base** | 8453 | `0x5cf4D0F64B2a4FF79775a5a4c63308fe20B76022` |
 | **Polygon** | 137 | `0x5cf4D0F64B2a4FF79775a5a4c63308fe20B76022` |
