@@ -5,7 +5,7 @@
   "type": "BEP20",
   "decimals": 6,
   "status": "active",
-  "website": "https://tenter.app",
+  "website": "https://tenter.io",
   "description": "TenterUSD official utility and payment stable asset.",
   "explorer": "https://bscscan.com/token/0x9A87097Eb03393bcD00e4dEF311f1E81970A7aaB",
   "links": [
